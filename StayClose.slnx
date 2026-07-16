@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="StayClose.Api/StayClose.Api.csproj" />
+  <Project Path="StayClose.Mobile/StayClose.Mobile.csproj" />
+</Solution>

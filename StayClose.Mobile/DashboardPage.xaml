@@ -1,0 +1,176 @@
+<ContentPage
+    xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+    xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+    x:Class="StayClose.Mobile.DashboardPage"
+    BackgroundColor="#121212">
+
+    <ScrollView>
+
+        <VerticalStackLayout Padding="20" Spacing="20">
+
+            <!-- HEADER -->
+            <Grid ColumnDefinitions="Auto,*,Auto">
+
+                <Button
+                    Text="👤"
+                    Clicked="OnProfileClicked"
+                    BackgroundColor="#1E1E1E"
+                    TextColor="White"
+                    WidthRequest="50"
+                    HeightRequest="50"
+                    CornerRadius="25"/>
+
+                <Label
+                    Grid.Column="1"
+                    Text="StayClose"
+                    HorizontalOptions="Center"
+                    VerticalOptions="Center"
+                    FontSize="28"
+                    FontAttributes="Bold"
+                    TextColor="White"/>
+
+                <Button
+                    Grid.Column="2"
+                    Text="🔔"
+                    BackgroundColor="#1E1E1E"
+                    TextColor="White"
+                    WidthRequest="50"
+                    HeightRequest="50"
+                    CornerRadius="25"/>
+
+            </Grid>
+
+            <!-- QUICK PULSE -->
+            <Frame
+                BackgroundColor="#1E1E1E"
+                CornerRadius="20"
+                Padding="15">
+
+                <VerticalStackLayout Spacing="12">
+
+                    <Label
+                        Text="How are you feeling today?"
+                        FontSize="18"
+                        FontAttributes="Bold"
+                        TextColor="White"/>
+
+                    <Entry
+                        x:Name="pulseEntry"
+                        Placeholder="tired today..."
+                        PlaceholderColor="Gray"
+                        TextColor="White"
+                        BackgroundColor="#2A2A2A"/>
+
+                    <Button
+                        Text="Post Pulse"
+                        Clicked="OnPostPulseClicked"
+                        BackgroundColor="#6C5CE7"
+                        TextColor="White"
+                        CornerRadius="12"/>
+
+                </VerticalStackLayout>
+
+            </Frame>
+
+            <!-- CAPSULE SECTION -->
+            <Label
+                Text="💌 Capsules"
+                FontSize="22"
+                FontAttributes="Bold"
+                TextColor="White"/>
+
+            <CollectionView
+                x:Name="capsuleList"
+                ItemsLayout="HorizontalList">
+
+                <CollectionView.ItemTemplate>
+
+                    <DataTemplate>
+
+                        <Frame
+                            WidthRequest="240"
+                            Margin="0,0,15,0"
+                            BackgroundColor="#2D3436"
+                            CornerRadius="20"
+                            Padding="15">
+
+                            <VerticalStackLayout>
+
+                                <Label
+                                    Text="{Binding SenderName}"
+                                    FontAttributes="Bold"
+                                    TextColor="White"/>
+
+                                <Label
+                                    Text="{Binding Content}"
+                                    Margin="0,10,0,0"
+                                    TextColor="#DDDDDD"/>
+
+                                <Label
+                                    Text="{Binding Intent}"
+                                    TextColor="#A29BFE"
+                                    FontSize="12"/>
+
+                            </VerticalStackLayout>
+
+                        </Frame>
+
+                    </DataTemplate>
+
+                </CollectionView.ItemTemplate>
+
+            </CollectionView>
+
+            <!-- FEED -->
+            <Label
+                Text="🌍 Friends Feed"
+                FontSize="22"
+                FontAttributes="Bold"
+                TextColor="White"/>
+
+            <CollectionView
+                x:Name="feedList">
+
+                <CollectionView.ItemTemplate>
+
+                    <DataTemplate>
+
+                        <Frame
+                            BackgroundColor="#1E1E1E"
+                            CornerRadius="18"
+                            Padding="15"
+                            Margin="0,0,0,15">
+
+                            <VerticalStackLayout Spacing="8">
+
+                                <Label
+                                    Text="{Binding User}"
+                                    FontAttributes="Bold"
+                                    FontSize="20"
+                                    TextColor="White"/>
+
+                                <Label
+                                    Text="{Binding Content}"
+                                    FontSize="16"
+                                    TextColor="#E0E0E0"/>
+
+                                <Label
+                                    Text="{Binding Time, StringFormat='{0:dd MMM yyyy hh:mm tt}'}"
+                                    FontSize="12"
+                                    TextColor="Gray"/>
+
+                            </VerticalStackLayout>
+
+                        </Frame>
+
+                    </DataTemplate>
+
+                </CollectionView.ItemTemplate>
+
+            </CollectionView>
+
+        </VerticalStackLayout>
+
+    </ScrollView>
+
+</ContentPage>

@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36202.13 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "StayClose.Api", "StayClose.Api.csproj", "{425551D8-A708-4AC9-B5E0-62D359C4210D}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{425551D8-A708-4AC9-B5E0-62D359C4210D}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{425551D8-A708-4AC9-B5E0-62D359C4210D}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{425551D8-A708-4AC9-B5E0-62D359C4210D}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{425551D8-A708-4AC9-B5E0-62D359C4210D}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {7DA8A3AD-57CC-4493-8B15-0C98265ACDA9}
+	EndGlobalSection
+EndGlobal
