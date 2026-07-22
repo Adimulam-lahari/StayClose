@@ -36,8 +36,9 @@ namespace StayClose.Api.Controllers
             var user = new User
             {
                 Email = dto.Email,
-                PasswordHash = BCrypt.Net.BCrypt.HashPassword(dto.Password)
+                PasswordHash = BCrypt.Net.BCrypt.HashPassword(dto.Password),
                 //PasswordHash = dto.Password // we will hash later
+                 DisplayName = dto.DisplayName
             };
 
             _context.Users.Add(user);
